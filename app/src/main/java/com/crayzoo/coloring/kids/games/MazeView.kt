@@ -41,7 +41,7 @@ class MazeView(host: Host) : GameView(host) {
     }
 
     override fun drawGame(c: Canvas) {
-        Ui.candy(c, RectF(board).apply { inset(-cell * 0.15f, -cell * 0.15f) }, 0xFF4CC38A.toInt(), cell * 0.3f)
+        Ui.panel(c, RectF(board).apply { inset(-cell * 0.15f, -cell * 0.15f) }, 0xFF4CC38A.toInt(), cell * 0.3f)
         path.strokeWidth = cell * 0.3f
         val p = android.graphics.Path()
         trail.forEachIndexed { i, (x, y) -> val cx = board.left + (x + 0.5f) * cell; val cy = board.top + (y + 0.5f) * cell; if (i == 0) p.moveTo(cx, cy) else p.lineTo(cx, cy) }

@@ -44,7 +44,7 @@ class BalloonsView(host: Host) : GameView(host) {
 
     override val animating get() = true
 
-    private val size get() = area.height() * 0.26f
+    private val size get() = area.height() * 0.36f
 
     private fun spawn() {
         // At least one in three balloons is a right answer, so the child never waits long.

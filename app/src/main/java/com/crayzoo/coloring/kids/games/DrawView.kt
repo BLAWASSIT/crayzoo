@@ -28,7 +28,7 @@ class DrawView(host: Host) : GameView(host) {
     private val clear = RectF()
     private val pen = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeCap = Paint.Cap.ROUND; strokeJoin = Paint.Join.ROUND }
 
-    init { ask(str(R.string.ask_color)) }
+    init { ask(str(R.string.ask_draw)) }
 
     override fun restart() { strokes.clear(); invalidate() }
 

@@ -43,7 +43,7 @@ class DotsView(host: Host) : GameView(host) {
 
     override fun drawGame(c: Canvas) {
         val now = SystemClock.uptimeMillis()
-        Ui.candy(c, box, Ui.CREAM, box.width() * 0.06f)
+        Ui.panel(c, box, Ui.CREAM, box.width() * 0.06f)
         val pts = dots.points
         val path = Path()
         for (i in 0 until dots.reached) { if (i == 0) path.moveTo(x(pts[i].x), y(pts[i].y)) else path.lineTo(x(pts[i].x), y(pts[i].y)) }

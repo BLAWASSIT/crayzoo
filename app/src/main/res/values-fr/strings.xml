@@ -20,6 +20,7 @@
     <string name="ask_maze">Aide le lion à trouver le gâteau</string>
     <string name="ask_memory">Trouve les paires</string>
     <string name="ask_jigsaw">Reconstitue l\'image</string>
+    <string name="ask_draw">Dessine avec ton doigt</string>
     <string name="ask_color">Choisis une couleur et touche pour colorier</string>
     <string name="ask_pixel">Associe les chiffres aux couleurs</string>
 

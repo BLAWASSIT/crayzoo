@@ -63,6 +63,15 @@ object Ui {
         c.drawRoundRect(r.left + inset, r.top + top + inset * 0.6f, r.right - inset, r.top + top + r.height() * 0.38f, radius * 0.6f, radius * 0.6f, fill)
     }
 
+    /** A flat rounded panel with a soft drop shadow, for big play areas. */
+    fun panel(c: Canvas, r: RectF, color: Int, radius: Float = r.height() * 0.06f) {
+        fill.shader = null
+        fill.color = shade(color, 0.7f)
+        c.drawRoundRect(r.left, r.top + r.height() * 0.02f, r.right, r.bottom + r.height() * 0.02f, radius, radius, fill)
+        fill.color = color
+        c.drawRoundRect(r, radius, radius, fill)
+    }
+
     /** White text with a dark outline, centered on (x, y). */
     fun label(c: Canvas, s: String, x: Float, y: Float, size: Float, color: Int = WHITE, outline: Int = INK) {
         text.textSize = size; textStroke.textSize = size

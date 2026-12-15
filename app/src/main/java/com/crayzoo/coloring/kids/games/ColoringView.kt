@@ -44,10 +44,10 @@ class ColoringView(host: Host, private val byNumber: Boolean) : GameView(host) {
 
     override fun layoutGame() {
         val side = area.height()
-        val paletteW = side * (if (byNumber) 0.22f else 0.36f)
+        val paletteW = side * 0.36f
         val left = area.left + (area.width() - side - paletteW) / 2 + side * 0.12f
         page.set(left, area.top, left + side, area.bottom)
-        crayons.layout(RectF(page.right + side * 0.04f, area.top, page.right + side * 0.04f + paletteW, area.bottom), if (byNumber) 1 else 2)
+        crayons.layout(RectF(page.right + side * 0.04f, area.top, page.right + side * 0.04f + paletteW, area.bottom), 2)
         val d = side * 0.2f
         done.set(area.left, area.bottom - d, area.left + d, area.bottom)
     }

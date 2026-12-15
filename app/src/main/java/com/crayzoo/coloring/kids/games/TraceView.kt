@@ -66,7 +66,7 @@ class TraceView(host: Host) : GameView(host) {
         if (doneAt != 0L && now - doneAt > 900) {
             if (index + 1 >= round.size) { doneAt = 0L; win(); } else { index++; begin() }
         }
-        Ui.candy(c, box, 0xFF5B3FD0.toInt(), box.width() * 0.08f)
+        Ui.panel(c, box, 0xFF5B3FD0.toInt(), box.width() * 0.08f)
         val w = box.width() * 0.085f
         val color = colors[index % colors.size]
         trace.strokes.forEachIndexed { si, pts ->
