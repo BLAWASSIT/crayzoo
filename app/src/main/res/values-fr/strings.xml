@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lang_code">fr</string>
+
+    <string name="ask_how_many">Combien de %1$s ?</string>
+    <string name="ask_which_more">Quel côté en a le plus ?</string>
+    <string name="ask_how_much">Combien en tout ?</string>
+    <string name="ask_find_letter">Trouve la lettre %1$s</string>
+    <string name="ask_first_letter">%1$s commence par…</string>
+    <string name="ask_odd_one">Lequel est différent ?</string>
+    <string name="ask_what_next">Qu\'est-ce qui vient après ?</string>
+    <string name="ask_biggest">Touche le plus grand</string>
+    <string name="ask_find_shape">Trouve : %1$s</string>
+    <string name="ask_find_color">Trouve le ballon %1$s</string>
+    <string name="ask_after_number">Qu\'est-ce qui vient après %1$s ?</string>
+    <string name="ask_pop_color">Éclate les ballons : %1$s !</string>
+    <string name="ask_pop_number">Éclate le numéro %1$s !</string>
+    <string name="ask_trace">Suis le trait avec ton doigt</string>
+    <string name="ask_dots">Relie les points</string>
+    <string name="ask_maze">Aide le lion à trouver le gâteau</string>
+    <string name="ask_memory">Trouve les paires</string>
+    <string name="ask_jigsaw">Reconstitue l\'image</string>
+    <string name="ask_color">Choisis une couleur et touche pour colorier</string>
+    <string name="ask_pixel">Associe les chiffres aux couleurs</string>
+
+    <string name="great_job">Bravo !</string>
+    <string name="well_done">Bien joué !</string>
+    <string name="super_word">Super !</string>
+    <string name="try_again">Essaie encore</string>
+
+    <string name="parents">Parents</string>
+    <string name="gate_title">Pour les grands</string>
+    <string name="gate_question">Touche la réponse : %1$d × %2$d</string>
+    <string name="remove_ads">Supprimer les pubs</string>
+    <string name="remove_ads_price">Supprimer les pubs · %1$s</string>
+    <string name="ads_removed">Pubs supprimées. Merci !</string>
+    <string name="store_not_ready">La boutique n\'est pas prête. Réessayez dans un instant.</string>
+    <string name="privacy_options">Choix de confidentialité</string>
+    <string name="sound_on">Son : activé</string>
+    <string name="sound_off">Son : désactivé</string>
+    <string name="close">Fermer</string>
+    <string name="gift">Cadeau : 3 nouveaux jeux</string>
+    <string name="gift_title">Regarder une courte vidéo ?</string>
+    <string name="gift_body">Après une courte vidéo, 3 jeux verrouillés s\'ouvrent pour votre enfant.</string>
+    <string name="gift_ok">Regarder</string>
+    <string name="gift_none">Pas de vidéo pour le moment. Réessayez plus tard.</string>
+    <string name="gift_thanks">3 nouveaux jeux sont ouverts !</string>
+    <string name="parents_body">Crayzoo propose 40 jeux. De nouveaux jeux s\'ouvrent au fil du jeu. Les pubs sont adaptées aux enfants et jamais personnalisées.</string>
+</resources>

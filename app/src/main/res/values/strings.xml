@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Crayzoo</string>
+    <string name="lang_code">en</string>
+
+    <!-- Quiz prompts, spoken and shown. %1$s is a word, %2$d a number. -->
+    <string name="ask_how_many">How many %1$s?</string>
+    <string name="ask_which_more">Which side has more?</string>
+    <string name="ask_how_much">How many in all?</string>
+    <string name="ask_find_letter">Find the letter %1$s</string>
+    <string name="ask_first_letter">%1$s starts with…</string>
+    <string name="ask_odd_one">Which one is different?</string>
+    <string name="ask_what_next">What comes next?</string>
+    <string name="ask_biggest">Tap the biggest</string>
+    <string name="ask_find_shape">Find the %1$s</string>
+    <string name="ask_find_color">Find the %1$s balloon</string>
+    <string name="ask_after_number">What comes after %1$s?</string>
+    <string name="ask_pop_color">Pop the %1$s balloons!</string>
+    <string name="ask_pop_number">Pop number %1$s!</string>
+    <string name="ask_trace">Trace with your finger</string>
+    <string name="ask_dots">Connect the dots</string>
+    <string name="ask_maze">Help the lion find the cake</string>
+    <string name="ask_memory">Find the pairs</string>
+    <string name="ask_jigsaw">Put the picture back together</string>
+    <string name="ask_color">Pick a color and tap to paint</string>
+    <string name="ask_pixel">Match the numbers to the colors</string>
+
+    <string name="great_job">Great job!</string>
+    <string name="well_done">Well done!</string>
+    <string name="super_word">Super!</string>
+    <string name="try_again">Try again</string>
+
+    <!-- Parents area -->
+    <string name="parents">Parents</string>
+    <string name="gate_title">For grown-ups</string>
+    <string name="gate_question">Tap the answer: %1$d × %2$d</string>
+    <string name="remove_ads">Remove ads</string>
+    <string name="remove_ads_price">Remove ads · %1$s</string>
+    <string name="ads_removed">Ads removed. Thank you!</string>
+    <string name="store_not_ready">The store is not ready. Please try again in a moment.</string>
+    <string name="privacy_options">Privacy choices</string>
+    <string name="sound_on">Sound: on</string>
+    <string name="sound_off">Sound: off</string>
+    <string name="close">Close</string>
+    <string name="gift">Free gift: 3 new games</string>
+    <string name="gift_title">Watch a short video?</string>
+    <string name="gift_body">After a short video, 3 locked games open for your child.</string>
+    <string name="gift_ok">Watch video</string>
+    <string name="gift_none">No video right now. Please try later.</string>
+    <string name="gift_thanks">3 new games are open!</string>
+    <string name="parents_body">Crayzoo has 40 games. New ones open as your child plays. Ads are kid-safe and never personalized.</string>
+</resources>

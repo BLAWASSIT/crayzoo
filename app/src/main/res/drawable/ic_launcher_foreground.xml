@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Leo the lion, Crayzoo's host, inside the adaptive icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Mane -->
+    <path android:fillColor="#F3902B" android:strokeColor="#3B2A4A" android:strokeWidth="1.6"
+        android:pathData="M54,25 C62,19 70,21 73,28 C80,28 85,34 83,41 C89,46 89,54 83,58 C86,65 82,72 75,72 C73,80 65,84 58,80 C54,86 46,86 42,80 C35,84 27,80 25,72 C18,72 14,65 17,58 C11,54 11,46 17,41 C15,34 20,28 27,28 C30,21 38,19 46,25 C48,22 52,22 54,25 Z" />
+    <!-- Ears -->
+    <path android:fillColor="#FFD166" android:strokeColor="#3B2A4A" android:strokeWidth="1.6"
+        android:pathData="M37,35 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <path android:fillColor="#FFD166" android:strokeColor="#3B2A4A" android:strokeWidth="1.6"
+        android:pathData="M71,35 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <!-- Face -->
+    <path android:fillColor="#FFD166" android:strokeColor="#3B2A4A" android:strokeWidth="1.6"
+        android:pathData="M54,56 m-19,0 a19,19 0 1,0 38,0 a19,19 0 1,0 -38,0" />
+    <!-- Muzzle -->
+    <path android:fillColor="#FFF1C9" android:strokeColor="#3B2A4A" android:strokeWidth="1.4"
+        android:pathData="M54,66 m-9,0 a9,7 0 1,0 18,0 a9,7 0 1,0 -18,0" />
+    <!-- Nose -->
+    <path android:fillColor="#8B4A2B" android:pathData="M50,60 L58,60 L54,64.5 Z" />
+    <!-- Eyes -->
+    <path android:fillColor="#3B2A4A" android:pathData="M47,52 m-2.4,0 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0" />
+    <path android:fillColor="#3B2A4A" android:pathData="M61,52 m-2.4,0 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0" />
+    <!-- Smile -->
+    <path android:strokeColor="#3B2A4A" android:strokeWidth="1.6" android:strokeLineCap="round"
+        android:pathData="M54,64.5 L54,67 M49,68 Q51.5,70 54,67 Q56.5,70 59,68" />
+</vector>
