@@ -52,7 +52,7 @@ class Crayons(val colors: IntArray, private val numbers: Boolean = false) {
                 paint.color = Ui.WHITE
                 c.drawPath(Ui.starPath(cx + r * 0.15f, cy + r * 0.1f, r * 0.45f), paint)
             }
-            if (color == ERASER) {
+            if (color == ERASER && !numbers) {
                 // An eraser: pink block on the white paint.
                 paint.color = 0xFFFF8FAB.toInt()
                 c.save(); c.rotate(-30f, cx, cy)
