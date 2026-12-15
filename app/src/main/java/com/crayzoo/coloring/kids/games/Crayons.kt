@@ -2,13 +2,12 @@ package com.crayzoo.coloring.kids.games
 
 import android.graphics.Canvas
 import android.graphics.Paint
-import android.graphics.Path
 import android.graphics.RectF
 import com.crayzoo.coloring.kids.Ui
 
 /**
- * The crayon box on the right of coloring and drawing screens. Each crayon is a big
- * target; the chosen one slides out.
+ * The paint box on the right of coloring and drawing screens: big round paints
+ * that small fingers can't miss. The chosen one gets a white ring.
  */
 class Crayons(val colors: IntArray, private val numbers: Boolean = false) {
     var selected = 0
@@ -32,33 +31,36 @@ class Crayons(val colors: IntArray, private val numbers: Boolean = false) {
     fun draw(c: Canvas) {
         for (i in colors.indices) {
             val s = slots[i]
-            val pad = s.height() * 0.14f
-            val out = if (i == selected) -s.width() * 0.12f else 0f
-            val body = RectF(s.left + s.width() * 0.22f + out, s.top + pad, s.right - s.width() * 0.08f + out, s.bottom - pad)
-            val tip = body.width() * 0.0f + body.height() * 0.55f
+            val sel = i == selected
+            val r = minOf(s.width(), s.height()) * (if (sel) 0.47f else 0.4f)
+            val cx = s.centerX(); val cy = s.centerY()
             val color = colors[i]
-            paint.shader = null
-            outline.strokeWidth = s.height() * 0.05f
-            // Tip, then the body with a paper band.
-            val p = Path().apply {
-                moveTo(body.left + tip, body.top); lineTo(body.left, body.centerY()); lineTo(body.left + tip, body.bottom); close()
+            outline.strokeWidth = r * 0.12f
+            if (sel) {
+                // A white ring shows the chosen paint.
+                paint.color = Ui.WHITE
+                c.drawCircle(cx, cy, r * 1.12f, paint)
             }
+            paint.color = Ui.shade(if (color == GLITTER) Ui.GOLD else color, 0.75f)
+            c.drawCircle(cx, cy + r * 0.1f, r, paint)
             paint.color = if (color == GLITTER) Ui.GOLD else color
-            c.drawPath(p, paint); c.drawPath(p, outline)
-            val rr = RectF(body.left + tip - 2f, body.top, body.right, body.bottom)
-            c.drawRoundRect(rr, body.height() * 0.25f, body.height() * 0.25f, paint)
-            paint.color = 0x55FFFFFF
-            c.drawRect(rr.left + rr.width() * 0.25f, rr.top, rr.left + rr.width() * 0.45f, rr.bottom, paint)
-            c.drawRoundRect(rr, body.height() * 0.25f, body.height() * 0.25f, outline)
+            c.drawCircle(cx, cy, r, paint)
+            c.drawCircle(cx, cy, r, outline)
+            paint.color = 0x66FFFFFF
+            c.drawCircle(cx - r * 0.35f, cy - r * 0.35f, r * 0.25f, paint)
             if (color == GLITTER) {
                 paint.color = Ui.WHITE
-                for (k in 0 until 3) c.drawPath(Ui.starPath(rr.left + rr.width() * (0.3f + k * 0.22f), rr.centerY() + (k - 1) * rr.height() * 0.15f, rr.height() * 0.2f), paint)
+                c.drawPath(Ui.starPath(cx + r * 0.15f, cy + r * 0.1f, r * 0.45f), paint)
             }
             if (color == ERASER) {
+                // An eraser: pink block on the white paint.
                 paint.color = 0xFFFF8FAB.toInt()
-                c.drawRoundRect(RectF(rr.right - rr.width() * 0.3f, rr.top, rr.right, rr.bottom), body.height() * 0.25f, body.height() * 0.25f, paint)
+                c.save(); c.rotate(-30f, cx, cy)
+                c.drawRoundRect(cx - r * 0.55f, cy - r * 0.28f, cx + r * 0.55f, cy + r * 0.28f, r * 0.12f, r * 0.12f, paint)
+                c.drawRoundRect(cx - r * 0.55f, cy - r * 0.28f, cx + r * 0.55f, cy + r * 0.28f, r * 0.12f, r * 0.12f, outline)
+                c.restore()
             }
-            if (numbers) Ui.label(c, "${i + 1}", rr.left + rr.width() * 0.62f, rr.centerY(), rr.height() * 0.62f)
+            if (numbers) Ui.label(c, "${i + 1}", cx, cy, r * 0.95f)
         }
     }
 

@@ -46,7 +46,7 @@ class SceneView(host: Host) : GameView(host) {
         done.set(area.left, area.bottom - d, area.left + d, area.bottom)
         clear.set(area.left, area.bottom - d * 2.25f, area.left + d, area.bottom - d * 1.25f)
         if (host.demo && placed.isEmpty()) {
-            val size = stage.height() * (if (variant == "dressup") 0.3f else 0.26f)
+            val size = stage.height() * (if (variant == "dressup") 0.3f else 0.34f)
             val spots = when (variant) {
                 "dressup" -> listOf(2 to (.5f to .18f), 3 to (.5f to .33f), 4 to (.5f to .62f))
                 "cake" -> listOf(0 to (.38f to .14f), 0 to (.62f to .14f), 1 to (.5f to .32f), 2 to (.3f to .68f), 4 to (.7f to .68f))
@@ -119,7 +119,7 @@ class SceneView(host: Host) : GameView(host) {
                 if (clear.contains(e.x, e.y)) { placed.clear(); host.sound.play(Sound.Fx.PAINT); return true }
                 val t = tray.indexOfFirst { it.contains(e.x, e.y) }
                 if (t >= 0) {
-                    val size = stage.height() * (if (variant == "dressup") 0.3f else 0.26f)
+                    val size = stage.height() * (if (variant == "dressup") 0.3f else 0.34f)
                     val p = Placed(stickers[t], e.x, e.y - size * 0.6f, size, now)
                     placed += p; drag = p; dx = 0f; dy = -size * 0.6f
                     host.sound.play(Sound.Fx.POP)

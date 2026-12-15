@@ -8,6 +8,8 @@ mkdir -p "$OUT"
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 adb shell settings put system accelerometer_rotation 0
 adb shell settings put system user_rotation 1
+# Skip the one-time "Viewing full screen" tip so it doesn't cover screenshots.
+adb shell settings put secure immersive_mode_confirmations confirmed
 adb logcat -c
 adb shell am start -n $PKG/.MainActivity
 sleep 15
@@ -27,7 +29,7 @@ n=10
 for id in $(cat scripts/activities.txt); do
   adb shell am force-stop $PKG
   adb shell am start -n $PKG/.MainActivity --es open "$id" --ez demo true
-  sleep 5
+  sleep 9
   adb exec-out screencap -p > "$OUT/$n-$id.png"
   n=$((n+1))
 done
@@ -35,7 +37,7 @@ done
 # Play a quiz: tap around the answer row, then the celebration.
 adb shell am force-stop $PKG
 adb shell am start -n $PKG/.MainActivity --es open count
-sleep 5
+sleep 9
 for x in 700 1100 1500 900 1300; do adb shell input tap $x 800; sleep 1; done
 adb exec-out screencap -p > "$OUT/90-quiz-played.png"
 

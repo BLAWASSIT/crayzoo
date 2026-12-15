@@ -24,9 +24,12 @@ class Sound(context: Context, private val prefs: Prefs) {
         .setMaxStreams(8)
         .setAudioAttributes(AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_GAME).setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION).build())
         .build()
-    private val ids = HashMap<String, Int>()
+    private val ids = java.util.concurrent.ConcurrentHashMap<String, Int>()
 
-    init {
+    // Synthesizing takes a moment on first launch, so it runs off the main thread.
+    init { Thread { loadAll(context) }.start() }
+
+    private fun loadAll(context: Context) {
         val dir = File(context.cacheDir, "sfx-v1").apply { mkdirs() }
         fun load(name: String, make: () -> FloatArray) {
             val f = File(dir, "$name.wav")
